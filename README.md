@@ -1,6 +1,11 @@
 ESP32 Async Game Server 🎮⚡
 
 A full-stack embedded system that hosts and serves a web-based video game directly from an ESP32 microcontroller, controlled in real time through physical hardware.
+![ESP32](https://img.shields.io/badge/Hardware-ESP32-red)
+![C++](https://img.shields.io/badge/Firmware-C%2B%2B-blue)
+![JavaScript](https://img.shields.io/badge/Frontend-HTML5%20%2F%20JS-yellow)
+![Server](https://img.shields.io/badge/Server-Async-green)
+
 
 📋 Description
 
